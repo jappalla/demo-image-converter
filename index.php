@@ -668,6 +668,9 @@ $phpVersion = PHP_VERSION;
                 <button class="theme-toggle-ic" id="themeToggle" title="Cambia tema">
                     <i class="bi bi-sun-fill"></i>
                 </button>
+                <a href="https://github.com/jappalla/demo-image-converter" target="_blank" rel="noopener" class="btn btn-sm btn-outline-secondary rounded-pill ms-1">
+                    <i class="bi bi-github me-1"></i>GitHub
+                </a>
                 <a href="../" class="btn btn-sm btn-outline-secondary rounded-pill ms-1">
                     <i class="bi bi-arrow-left me-1"></i>Demo Hub
                 </a>
